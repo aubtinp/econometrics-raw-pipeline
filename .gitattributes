@@ -1,1 +1,4 @@
-output/** linguist-generated=true
+output/tables/* linguist-generated=true
+output/reports/* linguist-generated=true
+*.html linguist-generated=true
+*.tex linguist-generated=true
