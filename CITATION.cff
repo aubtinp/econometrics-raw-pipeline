@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "econometrics-raw-pipeline: Structure-Aware Reproducible Econometrics Pipeline in R"
+message: "If you use this pipeline template in your research, please cite it as below."
+type: software
+authors:
+  - family-names: "Parniani"
+    given-names: "Aubtin"
+repository-code: "https://github.com/aubtinp/econometrics-raw-pipeline"
+license: MIT
+version: "1.0.0"
+date-released: 2027-01-01
+keywords:
+  - econometrics
+  - causal-inference
+  - difference-in-differences
+  - reproducible-research
+  - R

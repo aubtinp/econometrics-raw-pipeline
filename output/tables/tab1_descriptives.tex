@@ -1,0 +1,23 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 1: Comprehensive Descriptive Statistics},
+note{}={Excess kurtosis reported (normal distribution = 0). |Skew| > 2 indicates heavy asymmetry.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-13}{solid, black, 0.05em},
+hline{1}={1-13}{solid, black, 0.08em},
+hline{9}={1-13}{solid, black, 0.08em},
+column{1-13}={}{halign=l},
+}                     %% tabularray inner close
+Variable & N & Mean & SD & Min & P10 & P25 & Median & P75 & P90 & Max & Skew & Kurt \\
+outcome & \num{390.00} & \num{57.91} & \num{11.80} & \num{34.54} & \num{46.76} & \num{51.67} & \num{56.69} & \num{62.75} & \num{68.38} & \num{176.72} & \num{4.81} & \num{43.32} \\
+did & \num{390.00} & \num{0.22} & \num{0.41} & \num{0.00} & \num{0.00} & \num{0.00} & \num{0.00} & \num{0.00} & \num{1.00} & \num{1.00} & \num{1.36} & \num{-0.15} \\
+log\_income & \num{390.00} & \num{11.07} & \num{0.22} & \num{10.48} & \num{10.79} & \num{10.91} & \num{11.09} & \num{11.24} & \num{11.37} & \num{11.75} & \num{-0.04} & \num{-0.42} \\
+unemp\_rate & \num{390.00} & \num{5.94} & \num{1.45} & \num{2.10} & \num{4.13} & \num{4.95} & \num{5.95} & \num{6.97} & \num{7.68} & \num{11.14} & \num{0.17} & \num{0.02} \\
+age\_share & \num{390.00} & \num{0.18} & \num{0.04} & \num{0.08} & \num{0.13} & \num{0.15} & \num{0.17} & \num{0.21} & \num{0.23} & \num{0.31} & \num{0.21} & \num{0.07} \\
+policy\_iv & \num{390.00} & \num{0.20} & \num{0.40} & \num{0.00} & \num{0.00} & \num{0.00} & \num{0.00} & \num{0.00} & \num{1.00} & \num{1.00} & \num{1.47} & \num{0.17} \\
+pop\_weight & \num{390.00} & \num{2.20} & \num{0.98} & \num{0.53} & \num{0.94} & \num{1.24} & \num{2.08} & \num{3.12} & \num{3.56} & \num{3.90} & \num{0.07} & \num{-1.30} \\
+\end{talltblr}
+\end{table}

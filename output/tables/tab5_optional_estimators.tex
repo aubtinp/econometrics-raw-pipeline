@@ -1,0 +1,29 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 5: Alternative and Optional Econometric Estimators},
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+note{ }={Compares primary specification against applicable alternative estimators (invalid models auto-skipped).},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-8}{solid, black, 0.05em},
+hline{4}={1-8}{solid, black, 0.05em},
+hline{1}={1-8}{solid, black, 0.08em},
+hline{12}={1-8}{solid, black, 0.08em},
+column{2-8}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& Primary (Ref) & PPML (Log-Points) & Median (Q50) & Random Effects & WLS (Weighted) & 2SLS / IV & Post-Double LASSO \\
+Treatment Effect & \num{8.404}*** & \num{0.146}*** & \num{3.006}*** & \num{9.769}*** & \num{8.202}*** & \num{8.384}*** & \num{8.403}*** \\
+& (\num{1.579}) & (\num{0.023}) & (\num{1.032}) & (\num{1.309}) & (\num{1.409}) & (\num{1.695}) & (\num{1.935}) \\
+Num.Obs. & \num{390} & \num{390} & \num{390} & \num{390} & \num{390} & \num{390} & \num{390} \\
+R2 & \num{0.548} & \num{0.165} & \num{0.191} & \num{0.256} & \num{0.564} & \num{0.545} & \num{0.548} \\
+R2 Adj. & \num{0.479} & \num{0.131} &  & \num{0.248} & \num{0.497} & \num{0.475} & \num{0.479} \\
+R2 Within & \num{0.155} & \num{0.029} &  &  & \num{0.172} & \num{0.149} &  \\
+R2 Within Adj. & \num{0.145} & \num{0.026} &  &  & \num{0.162} & \num{0.139} &  \\
+RMSE & \num{7.92} & \num{7.75} & \num{10.60} & \num{8.70} & \num{7.92} & \num{7.92} & \num{7.92} \\
+FE: year & X & X &  &  & X & X &  \\
+FE: region & X & X &  &  & X & X &  \\
+\end{talltblr}
+\end{table}

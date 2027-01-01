@@ -1,0 +1,15 @@
+Variable,Class,Missing_N,Missing_Pct,Unique_Vals
+region,character,0,0,40
+year,numeric,0,0,10
+treated,numeric,0,0,2
+treat_year,numeric,0,0,3
+urban_group,character,0,0,2
+pop_weight,numeric,0,0,38
+post,numeric,0,0,2
+policy_iv,numeric,0,0,2
+did,numeric,0,0,2
+income,numeric,6,1.5,395
+unemp_rate,numeric,4,1,397
+age_share,numeric,0,0,400
+outcome,numeric,0,0,400
+log_income,numeric,6,1.5,395

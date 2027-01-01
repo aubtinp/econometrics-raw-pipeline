@@ -1,0 +1,37 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 4: Main Regression Progression and Standard Error Specifications},
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+note{ }={Standard errors in parentheses. Columns (4)+ include entity and time fixed effects.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-7}{solid, black, 0.05em},
+hline{12}={1-7}{solid, black, 0.05em},
+hline{1}={1-7}{solid, black, 0.08em},
+hline{20}={1-7}{solid, black, 0.08em},
+column{2-7}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& (1) OLS (HC3) & (2) + Controls & (3) Entity FE & (4) TWFE (Cluster) & (5) TWFE (2-Way Cl.) & (6) TWFE (Drisc-Kr.) \\
+(Intercept) & \num{56.357}*** & \num{-47.078}** &  &  &  &  \\
+& (\num{0.488}) & (\num{20.339}) &  &  &  &  \\
+did & \num{7.106}*** & \num{5.756}*** & \num{11.393}*** & \num{8.404}*** & \num{8.404}*** & \num{8.404}*** \\
+& (\num{2.078}) & (\num{1.889}) & (\num{1.609}) & (\num{1.579}) & (\num{1.394}) & (\num{1.659}) \\
+log\_income &  & \num{10.576}*** & \num{7.008}*** & \num{5.807}*** & \num{5.807}** & \num{5.807}** \\
+&  & (\num{1.851}) & (\num{1.317}) & (\num{1.421}) & (\num{1.820}) & (\num{2.084}) \\
+unemp\_rate &  & \num{-2.137}*** & \num{-1.735}*** & \num{-1.593}*** & \num{-1.593}*** & \num{-1.593}*** \\
+&  & (\num{0.387}) & (\num{0.342}) & (\num{0.339}) & (\num{0.270}) & (\num{0.239}) \\
+age\_share &  & \num{-3.987} & \num{15.621}* & \num{15.292}* & \num{15.292} & \num{15.292}* \\
+&  & (\num{10.541}) & (\num{8.186}) & (\num{8.366}) & (\num{8.916}) & (\num{7.771}) \\
+Num.Obs. & \num{390} & \num{390} & \num{390} & \num{390} & \num{390} & \num{390} \\
+R2 & \num{0.062} & \num{0.172} & \num{0.531} & \num{0.548} & \num{0.548} & \num{0.548} \\
+R2 Adj. & \num{0.060} & \num{0.164} & \num{0.473} & \num{0.479} & \num{0.479} & \num{0.479} \\
+R2 Within &  &  & \num{0.291} & \num{0.155} & \num{0.155} & \num{0.155} \\
+R2 Within Adj. &  &  & \num{0.283} & \num{0.145} & \num{0.145} & \num{0.145} \\
+RMSE & \num{11.41} & \num{10.72} & \num{8.07} & \num{7.92} & \num{7.92} & \num{7.92} \\
+FE: region &  &  & X & X & X & X \\
+FE: year &  &  &  & X & X & X \\
+\end{talltblr}
+\end{table}

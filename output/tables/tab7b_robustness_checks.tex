@@ -1,0 +1,36 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 7B: Robustness Checks and Placebo Specification},
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-7}{solid, black, 0.05em},
+hline{12}={1-7}{solid, black, 0.05em},
+hline{1}={1-7}{solid, black, 0.08em},
+hline{20}={1-7}{solid, black, 0.08em},
+column{2-7}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& Baseline Primary & Winsorized (1\%/99\%) & IHS (asinh) Outcome & Log Outcome & Drop High Cook's D & Placebo Timing \\
+did & \num{8.404}*** & \num{6.058}*** & \num{0.129}*** & \num{0.129}*** & \num{5.887}*** &  \\
+& (\num{1.579}) & (\num{0.678}) & (\num{0.015}) & (\num{0.015}) & (\num{0.664}) &  \\
+log\_income & \num{5.807}*** & \num{6.649}*** & \num{0.107}*** & \num{0.107}*** & \num{7.305}*** & \num{5.918}*** \\
+& (\num{1.421}) & (\num{0.773}) & (\num{0.017}) & (\num{0.017}) & (\num{0.723}) & (\num{1.258}) \\
+unemp\_rate & \num{-1.593}*** & \num{-1.188}*** & \num{-0.025}*** & \num{-0.025}*** & \num{-1.113}*** & \num{-1.431}*** \\
+& (\num{0.339}) & (\num{0.152}) & (\num{0.004}) & (\num{0.004}) & (\num{0.120}) & (\num{0.302}) \\
+age\_share & \num{15.292}* & \num{11.990}** & \num{0.245}** & \num{0.245}** & \num{14.644}*** & \num{10.956} \\
+& (\num{8.366}) & (\num{4.843}) & (\num{0.110}) & (\num{0.110}) & (\num{4.375}) & (\num{7.043}) \\
+placebo\_did &  &  &  &  &  & \num{1.346} \\
+&  &  &  &  &  & (\num{1.197}) \\
+Num.Obs. & \num{390} & \num{390} & \num{390} & \num{390} & \num{383} & \num{305} \\
+R2 & \num{0.548} & \num{0.842} & \num{0.728} & \num{0.728} & \num{0.873} & \num{0.726} \\
+R2 Adj. & \num{0.479} & \num{0.817} & \num{0.686} & \num{0.686} & \num{0.853} & \num{0.670} \\
+R2 Within & \num{0.155} & \num{0.413} & \num{0.280} & \num{0.280} & \num{0.473} & \num{0.197} \\
+R2 Within Adj. & \num{0.145} & \num{0.406} & \num{0.271} & \num{0.271} & \num{0.467} & \num{0.184} \\
+RMSE & \num{7.92} & \num{3.24} & \num{0.09} & \num{0.09} & \num{2.86} & \num{4.44} \\
+FE: region & X & X & X & X & X & X \\
+FE: year & X & X & X & X & X & X \\
+\end{talltblr}
+\end{table}

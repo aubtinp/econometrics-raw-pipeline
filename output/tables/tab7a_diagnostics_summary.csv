@@ -1,0 +1,10 @@
+Test,Statistic,p_value
+Breusch-Pagan (Heteroskedasticity),9.708,0.0456
+Ramsey RESET (Functional Form),0.932,0.3948
+Shapiro-Wilk (Residual Normality),0.674,0
+Hausman Test (FE vs. Random Effects),15.907,0.0031
+Breusch-Godfrey/Wooldridge (Panel Serial Corr.),56.857,0
+Cook's Distance Influential Obs (> 4/N),7,NA
+Randomization Inference (Fisher Exact p),8.404,0
+Cinelli-Hazlett Robustness Value (RV_q=1),0.239,NA
+"Cinelli-Hazlett Significance RV (RV_q=1, alpha=0.05)",0.154,NA

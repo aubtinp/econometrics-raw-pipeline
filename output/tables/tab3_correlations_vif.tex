@@ -1,0 +1,21 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 3: Pairwise Correlations and Variance Inflation Factors (VIF)},
+note{}={VIF computed from pooled OLS specification; VIF > 5 warrants multicollinearity review, VIF > 10 indicates severe collinearity.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-7}{solid, black, 0.05em},
+hline{1}={1-7}{solid, black, 0.08em},
+hline{7}={1-7}{solid, black, 0.08em},
+column{1-7}={}{halign=l},
+}                     %% tabularray inner close
+Variable & outcome & did & log\_income & unemp\_rate & age\_share & VIF \\
+outcome & \num{1.00} & \num{0.25} & \num{0.22} & \num{-0.29} & \num{-0.02} &  \\
+did & \num{0.25} & \num{1.00} & \num{0.08} & \num{-0.12} & \num{0.03} & \num{1.02} \\
+log\_income & \num{0.22} & \num{0.08} & \num{1.00} & \num{-0.02} & \num{-0.01} & \num{1.01} \\
+unemp\_rate & \num{-0.29} & \num{-0.12} & \num{-0.02} & \num{1.00} & \num{0.06} & \num{1.02} \\
+age\_share & \num{-0.02} & \num{0.03} & \num{-0.01} & \num{0.06} & \num{1.00} & \num{1.00} \\
+\end{talltblr}
+\end{table}

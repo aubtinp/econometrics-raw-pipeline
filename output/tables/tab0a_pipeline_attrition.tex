@@ -1,0 +1,23 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 0A: Sample Construction, Structural Audit, and Pipeline Attrition},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]},
+hline{2}={1-2}{solid, black, 0.05em},
+hline{1}={1-2}{solid, black, 0.08em},
+hline{10}={1-2}{solid, black, 0.08em},
+column{1-2}={}{halign=l},
+}                     %% tabularray inner close
+Stage & Value \\
+Raw CSV observations & 402 \\
+Exact duplicate rows removed & 2 \\
+Conflicting key duplicates resolved & 0 \\
+Rows dropped for missing core variables & 10 \\
+Final analysis sample (N) & 390 \\
+Detected data structure & panel \\
+Unique entities / Unique periods & 40 / 10 \\
+Extreme outcome outliers flagged (> 3*IQR) & 3 \\
+\end{talltblr}
+\end{table}

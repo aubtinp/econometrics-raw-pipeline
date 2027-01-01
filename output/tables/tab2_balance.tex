@@ -1,0 +1,21 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 2: Pre-Treatment Covariate Balance (Treated vs. Control)},
+note{}={Normalized difference = (Mean\_T - Mean\_C) / sqrt(0.5 * (Var\_T + Var\_C)); |Norm\_Diff| < 0.25 indicates good balance (Imbens \& Rubin 2015).},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]Q[]},
+hline{2}={1-9}{solid, black, 0.05em},
+hline{1}={1-9}{solid, black, 0.08em},
+hline{7}={1-9}{solid, black, 0.08em},
+column{1-9}={}{halign=l},
+}                     %% tabularray inner close
+Variable & Treated\_M & Treated\_SD & Control\_M & Control\_SD & Diff & t\_stat & p\_value & Norm\_Diff \\
+outcome & \num{52.77} & \num{9.35} & \num{57.96} & \num{7.66} & \num{-5.19} & \num{-4.74} & \num{0.00} & \num{-0.61} \\
+log\_income & \num{11.02} & \num{0.21} & \num{11.09} & \num{0.23} & \num{-0.07} & \num{-2.53} & \num{0.01} & \num{-0.31} \\
+unemp\_rate & \num{6.30} & \num{1.57} & \num{5.91} & \num{1.40} & \num{0.39} & \num{2.09} & \num{0.04} & \num{0.26} \\
+age\_share & \num{0.18} & \num{0.04} & \num{0.18} & \num{0.04} & \num{0.00} & \num{0.63} & \num{0.53} & \num{0.08} \\
+pop\_weight & \num{2.51} & \num{0.86} & \num{1.91} & \num{1.00} & \num{0.60} & \num{5.32} & \num{0.00} & \num{0.64} \\
+\end{talltblr}
+\end{table}

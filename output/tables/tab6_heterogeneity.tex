@@ -1,0 +1,35 @@
+\begin{table}
+\centering
+\begin{talltblr}[         %% tabularray outer open
+caption={Table 6: Subgroup Heterogeneity Analysis},
+note{}={* p \num{< 0.1}, ** p \num{< 0.05}, *** p \num{< 0.01}},
+note{ }={Separate estimations (TWFE (Entity-Clustered SE)) within each level of urban\_group.},
+]                     %% tabularray outer close
+{                     %% tabularray inner open
+colspec={Q[]Q[]Q[]},
+hline{2}={1-3}{solid, black, 0.05em},
+hline{10}={1-3}{solid, black, 0.05em},
+hline{1}={1-3}{solid, black, 0.08em},
+hline{18}={1-3}{solid, black, 0.08em},
+column{2-3}={}{halign=c},
+column{1}={}{halign=l},
+}                     %% tabularray inner close
+& Subgroup: Urban & Subgroup: Rural \\
+did & \num{8.538}*** & \num{7.994}*** \\
+& (\num{1.251}) & (\num{2.680}) \\
+log\_income & \num{5.529}*** & \num{6.278}** \\
+& (\num{1.588}) & (\num{2.198}) \\
+unemp\_rate & \num{-1.358}*** & \num{-1.886}*** \\
+& (\num{0.403}) & (\num{0.625}) \\
+age\_share & \num{2.215} & \num{25.042}** \\
+& (\num{12.999}) & (\num{11.579}) \\
+Num.Obs. & \num{195} & \num{195} \\
+R2 & \num{0.653} & \num{0.521} \\
+R2 Adj. & \num{0.585} & \num{0.427} \\
+R2 Within & \num{0.269} & \num{0.123} \\
+R2 Within Adj. & \num{0.251} & \num{0.101} \\
+RMSE & \num{5.22} & \num{9.76} \\
+FE: region & X & X \\
+FE: year & X & X \\
+\end{talltblr}
+\end{table}

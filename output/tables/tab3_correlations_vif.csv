@@ -1,0 +1,6 @@
+Variable,outcome,did,log_income,unemp_rate,age_share,VIF
+outcome,1,0.249,0.224,-0.292,-0.024,NA
+did,0.249,1,0.079,-0.121,0.029,1.02
+log_income,0.224,0.079,1,-0.023,-0.009,1.01
+unemp_rate,-0.292,-0.121,-0.023,1,0.056,1.02
+age_share,-0.024,0.029,-0.009,0.056,1,1

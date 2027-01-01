@@ -1,0 +1,9 @@
+Stage,Value
+Raw CSV observations,402
+Exact duplicate rows removed,2
+Conflicting key duplicates resolved,0
+Rows dropped for missing core variables,10
+Final analysis sample (N),390
+Detected data structure,panel
+Unique entities / Unique periods,40 / 10
+Extreme outcome outliers flagged (> 3*IQR),3

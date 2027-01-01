@@ -1,0 +1,13 @@
+Method,Status,Reason
+OLS (HC3 Robust SE),Valid,Valid baseline specification.
+Two-Way Fixed Effects (TWFE),Caution,Staggered adoption detected: TWFE can have negative weights; verify with Sun & Abraham (2021).
+Sun & Abraham (2021) Event Study,Valid,Absorbing binary treatment detected (2 cohort(s)).
+PPML / Poisson (fepois),Valid,Outcome is strictly non-negative.
+Log-Outcome Robustness,Valid,All outcomes strictly positive.
+Quantile Regression (quantreg),Valid,Continuous outcome supports distributional quantile effects.
+Random Effects + Hausman Test,Valid,Panel structure supports within vs. random effects comparison.
+2SLS / Instrumental Variables,Valid,Instrument column 'policy_iv' present.
+Weighted Least Squares (WLS),Valid,Strictly positive weights 'pop_weight' present.
+Double-Selection LASSO,Valid,Sufficient controls for post-double-selection.
+Subgroup Heterogeneity,Valid,Subgroup column 'urban_group' has >= 2 levels.
+Randomization Inference (Fisher),Valid,Cohort assignment can be permuted across panel units.
